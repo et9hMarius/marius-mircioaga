@@ -1,0 +1,1 @@
+import{i as e}from"./sun.W_qDdrK8.js";var t=document.querySelector(`.stairlight`),n=document.documentElement,r=e=>{e?n.dataset.lamp=`on`:delete n.dataset.lamp,t.setAttribute(`aria-checked`,String(e)),dispatchEvent(new CustomEvent(`lamp`,{detail:e}))};r(e()),t.addEventListener(`click`,()=>{n.dataset.dark===void 0?r(!(`lamp`in n.dataset)):(delete n.dataset.dark,r(!0))});

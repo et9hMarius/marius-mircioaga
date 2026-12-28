@@ -1,0 +1,41 @@
+# Marius Mircioaga
+
+> Full-stack developer in Pitești, Romania. Founder of ARCHDEVS (https://archdevs.org/). This is the personal site: a block of flats in which every flat is one project.
+
+The short version for people in a hurry: https://mariusmircioaga.com/short/
+Contact: https://mariusmircioaga.com/about/#write
+
+## Projects
+
+- [The street map](https://mariusmircioaga.com/street-map/): In 2023 I wrote a map that finds the way through a city. It had two faults, and nobody noticed either of them. You can fix both here.
+- [The supermarket game](https://mariusmircioaga.com/survivors/): A survivors game in a supermarket after closing time. You walk, the weapons fire by themselves and the coins come to you.
+- [The old television](https://mariusmircioaga.com/old-tv/): A game from my computer ran at 11 frames a second on an old television. The computer had almost nothing to do. See if you can fix it.
+- [The Great Christmas Dig](https://mariusmircioaga.com/christmas-dig/): In this Roblox game somebody has buried Christmas in snow and you dig it out. Here is a small mountain to practise on.
+- [Guesstape](https://mariusmircioaga.com/guesstape/): A music game from September 2026: you hear a tenth of a second of a song and say what it is. Free, no account, up to 12 people.
+- [An app for a whole life](https://mariusmircioaga.com/life-in-an-app/): A private app for my tasks, my food and my university. Each of its 25 parts has a switch here, and only one of them stays on.
+- [Newton’s apple](https://mariusmircioaga.com/apple/): An apple that falls exactly as the school formula says. Pull it down, let go, then try it on the Moon, on Mars and on Jupiter.
+- [The cat battle](https://mariusmircioaga.com/cat-battle/): A small battle game I made for a friend, starring their real cat. You pick the moves, and the rat has opinions.
+- [No Limits](https://mariusmircioaga.com/no-limits/): My first browser extension counted the seconds I spent on every website. Here you can find out how long six of them are.
+- [Home-made audio CDs](https://mariusmircioaga.com/burned-cds/): I still make audio CDs at home. Here’s one for you: write on it, burn it and hear what your writing sounds like.
+- [The evening server](https://mariusmircioaga.com/evening-server/): A Minecraft world for friends, with 300 mods and opening hours. Here you can build on a small island, where a dragon needs somewhere to land.
+- [The rose and the laser](https://mariusmircioaga.com/rose-or-laser/): My webcam toy: an open palm for the rose, two fingers for the laser. Here one finger plays both hands, and your camera stays off.
+- [The tavern sign](https://mariusmircioaga.com/tavern-sign/): A friend who draws had a page that said “commissions open” in a small glowing badge. Press it and you get what I asked for instead.
+- [The week as a barbell](https://mariusmircioaga.com/barbell/): A page where every training session I finish is a plate on a bar, and my coach sees the same bar. Load a week and lift it.
+- [Five homepages](https://mariusmircioaga.com/five-front-doors/): My homepages since 2022 were a newspaper, a red circle, a rocket and a purple M. The fifth is this house. You can walk into all of them.
+- [A fake newspaper](https://mariusmircioaga.com/rogue-programmer/): My first portfolio was a fake newspaper that warned the town about me. Type a name, and the next front page is about somebody else.
+- [A character sheet for a unicorn](https://mariusmircioaga.com/level-10-unicorn/): I play a bard in a role-playing game, and the bard is a rainbow unicorn. Throw the die and see how far you get with the numbers on my sheet.
+- [Quiet hours](https://mariusmircioaga.com/quiet-hours/): This wall of loudspeakers plays trance, and every light is a sound. The slider walks you from the flat next door into the room.
+
+## Notes
+
+- [Half of my commit messages fit in six letters](https://mariusmircioaga.com/notes/a-full-stop/): The 102 messages I typed into my public projects since 2023, counted. One is a full stop. Guess what seven of them changed.
+- [My server threw out anybody who stayed dead for 30 seconds](https://mariusmircioaga.com/notes/dead-for-30-seconds/): Minecraft 1.21.1, NeoForge, Packet Fixer: stay on the death screen and you’re kicked, with “Timed out” in the log. Two lines repair it.
+- [For three years my A* was Dijkstra in a costume](https://mariusmircioaga.com/notes/dijkstra-in-a-costume/): In 2023 I wrote a route finder for real streets. Its clever half measured in degrees while the streets were in metres, so it did nothing for three years.
+- [My front page held its breath for half a second](https://mariusmircioaga.com/notes/half-a-second/): Your graphics card draws the house on my front page. Getting it ready froze everything for 564 milliseconds. A helper brought it down to 5.
+- [Two free effects said “No scripts”, and both had two](https://mariusmircioaga.com/notes/no-scripts-inside/): Two free Roblox packs hid a fake Studio window, most likely to get my login. How to look inside one before you press Play.
+- [The graphics card was asleep and the game still crawled](https://mariusmircioaga.com/notes/slow-game-on-the-tv/): A PC game at 17 fps on the television, with a graphics card that is 96% idle. Where to look first, and what a second screen has to do with it.
+
+## About
+
+- [About](https://mariusmircioaga.com/about/)
+- [All projects on one list](https://mariusmircioaga.com/projects/)

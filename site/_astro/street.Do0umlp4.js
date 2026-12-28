@@ -1,0 +1,1 @@
+import{n as e,t}from"./film.BFnMpvyZ.js";var n=512,r=288,i=11,a;function o(n,r){a??=e(n),n.setTransform(512/t,0,0,.5,0,0),a.picture(r+2),a.number(11)}export{o as draw,i as fps,r as h,n as w};

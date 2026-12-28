@@ -1,23 +1,181 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "trailingSlash": false,
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/404.html" }
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "site",
+  "redirects": [
+    {
+      "source": "/projects/ceoclubscrm",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/projects/ceoclubscrm/",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/projects/zenkoai",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/projects/zenkoai/",
+      "destination": "/projects/",
+      "statusCode": 301
+    },
+    {
+      "source": "/og-image.png",
+      "destination": "/og/home.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles",
+      "destination": "/notes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/",
+      "destination": "/notes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/:path*",
+      "destination": "/notes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path([^./]+(?:/[^./]+)*)",
+      "destination": "/:path/",
+      "statusCode": 308
+    }
   ],
   "headers": [
     {
-      "source": "/images/(.*)",
+      "source": "/(.*)",
       "headers": [
         {
-          "key": "Cache-Control",
-          "value": "public, max-age=604800, stale-while-revalidate=86400"
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-NMkA9DVxhX8AlQPY7Th3sObajvavEpKHjHB5vq4478Y=' 'sha256-pW5CuegnO82JPPjSqijPYVeAhz2tOIV696UVHsBsnBg=' 'sha256-WQDSJwsz3Gkd3hEfMnEh3U+tIuyl3PBRqrJmPTXNV/U=' 'sha256-RILSKQ/ldkvK7AaIeEZoPpFnJXbLx46O2qpJrNkkYO0=' 'sha256-qyCvhpgBeADi6Ctr2RoGgtHtz1F/a7Anhy5uJdyEits=' 'sha256-nS7GT+vQkHSrA96gdmIFohMB8q7mEZ3rRV//7dFUUYs=' 'sha256-4USY/CSVBfm1G+IVWCXIEwGi5ID/Q7J+VSxRx0aaQnU=' 'sha256-HcuMM23qUuoruPRG/j7WtPsN3kEunRmv6O4+Gt2LkA8=' 'sha256-zpEjSqKFZxEMmicgxx+118MFRlDTAbVjAspBgtOWa1E=' 'sha256-B1ZkS9E6zZAuyvTK06oVSlXpCECBtEPpxFNVk6UKZcc=' 'sha256-PDLN+V9mAKAQyy4jle84CeV7riTvdQP0/ukDaf1T2Oo=' 'sha256-8ufUu4KpAaOrqaimgmDQOYHTv22TMKtOYRC/B7GDrjg=' 'sha256-N6V8pswYecNDhhAxY3PFPpFxhJl2mtIRSfSlgVW4YCM='; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
         }
       ]
     },
     {
-      "source": "/(sitemap.xml|feed.xml|llms.txt|robots.txt)",
+      "source": "/_astro/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/block/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/rooms/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/door/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/look/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/street/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/hall/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/stairs/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/streets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/og/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
       ]
     }
   ]
