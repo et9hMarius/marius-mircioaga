@@ -1,0 +1,1 @@
+try{new OffscreenCanvas(1,1).getContext(`webgl2`)}catch{}postMessage(0),close();

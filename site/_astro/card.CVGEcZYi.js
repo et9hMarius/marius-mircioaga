@@ -1,1 +1,0 @@
-export{t as ask,n as finished,r as link,i as software}from"./card.C67CK6GY.js";

@@ -1,0 +1,1 @@
+try{new OffscreenCanvas(1,1).getContext(`webgl2`,{powerPreference:`low-power`,failIfMajorPerformanceCaveat:!0})}catch{}postMessage(0),setTimeout(close,5e3);

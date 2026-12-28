@@ -1,0 +1,1 @@
+onmessage=()=>{try{new OffscreenCanvas(1,1).getContext(`2d`).fillRect(0,0,1,1)}catch{}postMessage(0)};
